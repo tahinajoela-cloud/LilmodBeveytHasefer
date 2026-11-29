@@ -126,7 +126,7 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ document.
 var box=document.getElementById('textSettings');
 box.innerHTML=KINDS.map(function(k){return '<fieldset style="border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px"><legend style="font-weight:800;color:var(--brand);padding:0 6px">'+k.label+'</legend>'
  +'<div class="tefy-grid">'
- +'<div class="field"><label>Fihaingon-tsoratra</label><div class="seg"><label><input type="radio" name="style-'+k.id+'" value="normal"> Tsy zoviana</label><label><input type="radio" name="style-'+k.id+'" value="italic"> Mitehi-kiho</label><label><input type="radio" name="style-'+k.id+'" value="bold"> Matavy</label><label><input type="radio" name="style-'+k.id+'" value="bolditalic"> Matavy mitehi-kiho</label></div></div>'
+ +'<div class="field"><label>Fihaingon-tsoratra</label><div class="seg"><label><input type="radio" name="style-'+k.id+'" value="normal"> Malia</label><label><input type="radio" name="style-'+k.id+'" value="italic"> Mandry</label><label><input type="radio" name="style-'+k.id+'" value="bold"> Matevina</label><label><input type="radio" name="style-'+k.id+'" value="bolditalic"> Mandry matevina</label></div></div>'
  +'<div class="field"><label>Haben-tsoratra: <span class="range-val" id="sizeVal-'+k.id+'">'+S[k.id].size+'</span></label><input type="range" id="size-'+k.id+'" min="12" max="48" step="1" value="'+S[k.id].size+'"></div>'
  +'<div class="field"><label>Lokon-tsoratra</label><input type="color" id="color-'+k.id+'" value="'+S[k.id].color+'"></div>'
  +'<div class="field"><label>Misafidy fanehoan-tsoratra</label><div class="font-picker" id="fontpicker-'+k.id+'"></div></div>'
